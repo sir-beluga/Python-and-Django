@@ -1,0 +1,13 @@
+thisList=["apple", "banana", "cherry"]
+# for i in thisList: # just loop thru
+#     print(i)
+
+# for i in range(len(thisList)):
+#     print(thisList[i])
+
+# i=0
+# while i<len(thisList):
+#     print(thisList[i])
+#     i+=1
+
+[print(x) for x in thisList]
