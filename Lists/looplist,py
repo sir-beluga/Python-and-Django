@@ -1,4 +1,4 @@
-thisList=["apple", "banana", "cherry"]
+thisList=["apple", "banana", "cherry",""]
 # for i in thisList: # just loop thru
 #     print(i)
 
