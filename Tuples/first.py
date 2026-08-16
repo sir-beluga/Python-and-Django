@@ -37,3 +37,9 @@ print(type(tup))
 
 Hello=tuple((1,2,3,4,5,6))
 print(type(Hello))
+
+
+import camelcase
+c=camelcase.CamelCase()
+this="Hello world"
+print(c.hump(this))
