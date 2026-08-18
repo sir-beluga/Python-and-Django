@@ -4,6 +4,10 @@ print(myTuple)
 # tuples are ordered and immutable data types we can create tuples without braces
 
 fruits='apple','orange','banana','jackfruit','avocad0','dragonfruit'
+
+# check if item exists 
+if "apple" in fruits:
+    print("apple is in fruits")
 print(type(fruits))
 
 # accessing 
