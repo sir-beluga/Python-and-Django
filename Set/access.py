@@ -30,3 +30,10 @@ for i,place in enumerate(places):
 institutes={'GGSC','CBES','JMSS','Mirror','SCOITEC'}
 for i,institute in enumerate(institutes):
     print(i,institute)
+
+
+
+## checking whether item in in the set.
+
+newset={'apple','cider','vodka','rum','whiskey'}
+print("apple" in newset)
